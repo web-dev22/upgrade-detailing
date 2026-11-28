@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UPGRADE DETAILING — детейлинг-студия в Барнауле | Оклейка плёнкой, полировка, тонировка</title>
+<meta name="description" content="Профессиональная оклейка антигравийной полиуретановой плёнкой, детейлинг-полировка, тонирование по ГОСТу и тюнинг внедорожников в Барнауле. г. Барнаул, ул. Попова, 165Б. Рейтинг 5.0 в 2ГИС.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0A0C'/%3E%3Cpath d='M8 9l8 15 8-15h-4.2L16 16.6 12.2 9z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        graphite: '#0A0A0C',
+        card: '#131317',
+        card2: '#17171D',
+        silver: '#C7C9D1'
+      },
+      fontFamily: {
+        montserrat: ['Montserrat', 'sans-serif'],
+        inter: ['Inter', 'sans-serif']
+      },
+      boxShadow: {
+        glow: '0 0 60px -12px rgba(255,255,255,0.14)',
+        'glow-sm': '0 0 30px -6px rgba(255,255,255,0.10)',
+        card: '0 20px 50px -20px rgba(0,0,0,0.8)'
+      }
+    }
+  }
+}
+</script>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+  ::selection { background: rgba(255,255,255,0.9); color: #0A0A0C; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #0A0A0C; }
+  ::-webkit-scrollbar-thumb { background: #2A2A31; border-radius: 8px; border: 2px solid #0A0A0C; }
+  ::-webkit-scrollbar-thumb:hover { background: #3F3F49; }
+  html { scroll-behavior: smooth; }
+  body { -webkit-font-smoothing: antialiased; }
+
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s cubic-bezier(.16,1,.3,1), transform .8s cubic-bezier(.16,1,.3,1); }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* Marquee */
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .marquee-track { animation: marquee 38s linear infinite; }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+
+  /* Buttons */
+  .btn-primary { position: relative; overflow: hidden; }
+  .btn-primary::after {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(115deg, transparent 30%, rgba(10,10,12,.12) 46%, transparent 62%);
+    transform: translateX(-120%); transition: transform .7s ease;
+  }
+  .btn-primary:hover::after { transform: translateX(120%); }
+
+  /* Quiz option cards */
+  .quiz-opt { cursor: pointer; user-select: none; transition: all .25s ease; }
+  .quiz-opt:hover { border-color: rgba(255,255,255,0.35); transform: translateY(-2px); }
+  .quiz-opt.selected { border-color: rgba(255,255,255,0.9); background: rgba(255,255,255,0.07); box-shadow: 0 0 30px -8px rgba(255,255,255,0.25); }
+  .quiz-opt.selected .quiz-check { opacity: 1; transform: scale(1); }
+  .quiz-check { opacity: 0; transform: scale(.5); transition: all .25s ease; }
+
+  /* Toast */
+  @keyframes toast-in { from { opacity: 0; transform: translateY(16px) scale(.96); } to { opacity: 1; transform: none; } }
+  @keyframes toast-out { to { opacity: 0; transform: translateY(10px) scale(.97); } }
+  .toast { animation: toast-in .45s cubic-bezier(.16,1,.3,1); }
+  .toast.hide { animation: toast-out .35s ease forwards; }
+
+  /* Modal / lightbox */
+  @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes pop-in { from { opacity: 0; transform: translateY(24px) scale(.97); } to { opacity: 1; transform: none; } }
+  .overlay-show { animation: fade-in .3s ease forwards; }
+  .panel-show { animation: pop-in .4s cubic-bezier(.16,1,.3,1) forwards; }
+
+  .field {
+    background: rgba(255,255,255,0.04); border: 1px solid #27272A; border-radius: 14px;
+    transition: border-color .25s ease, box-shadow .25s ease;
+  }
+  .field:focus { outline: none; border-color: rgba(255,255,255,0.55); box-shadow: 0 0 0 4px rgba(255,255,255,0.06); }
+  .field::placeholder { color: #52525B; }
+</style>
+</head>
+<body class="bg-graphite text-zinc-100 font-inter overflow-x-hidden">
+
+<!-- Фоновые свечения -->
+<div class="pointer-events-none fixed inset-0 -z-10">
+  <div class="absolute -top-40 left-1/2 -translate-x-1/2 h-[520px] w-[820px] rounded-full bg-white/[0.045] blur-[140px]"></div>
+  <div class="absolute top-1/3 -left-40 h-[420px] w-[420px] rounded-full bg-zinc-400/[0.05] blur-[120px]"></div>
+  <div class="absolute bottom-0 -right-40 h-[460px] w-[460px] rounded-full bg-white/[0.04] blur-[130px]"></div>
+</div>
+
+<!-- ================= ШАПКА ================= -->
+<header id="header" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-transparent">
+  <div class="hidden lg:block border-b border-zinc-800/60 bg-graphite/60 backdrop-blur-xl">
+    <div class="mx-auto max-w-7xl px-6 flex items-center justify-between py-2 text-[13px] text-zinc-400">
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-1.5"><i data-lucide="map-pin" class="w-3.5 h-3.5 text-zinc-500"></i>г. Барнаул, ул. Попова, 165Б</span>
+        <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3.5 h-3.5 text-zinc-500"></i>Пн–Пт: 10:00–19:00&nbsp;|&nbsp;Сб: 10:00–14:00</span>
+      </div>
+      <span class="flex items-center gap-1.5 text-zinc-300"><i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-400"></i>5.0 в 2ГИС · 203 отзыва · Лауреат Премии 2ГИС</span>
+    </div>
+  </div>
+  <div id="header-main" class="bg-graphite/70 backdrop-blur-xl">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 flex items-center justify-between gap-4 py-3.5">
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <span class="grid place-items-center w-10 h-10 rounded-xl bg-white text-graphite font-montserrat font-extrabold text-xl shadow-glow-sm group-hover:shadow-glow transition-shadow">U</span>
+        <span class="leading-none">
+          <span class="block font-montserrat font-extrabold tracking-wide text-[15px] sm:text-base">UPGRADE</span>
+          <span class="block font-montserrat font-semibold tracking-[0.32em] text-[9px] sm:text-[10px] text-zinc-500">DETAILING</span>
+        </span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-8 text-sm text-zinc-400">
+        <a href="#services" class="hover:text-white transition-colors">Услуги</a>
+        <a href="#calculator" class="hover:text-white transition-colors">Калькулятор</a>
+        <a href="#works" class="hover:text-white transition-colors">Наши работы</a>
+        <a href="#contacts" class="hover:text-white transition-colors">Контакты</a>
+      </nav>
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="tel:+79059273868" class="hidden sm:flex items-center gap-2 text-sm font-semibold text-zinc-200 hover:text-white transition-colors">
+          <i data-lucide="phone" class="w-4 h-4 text-zinc-500"></i>+7 (905) 927-38-68
+        </a>
+        <a href="https://wa.me/79020066777?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81" target="_blank" rel="noopener"
+           class="btn-primary hidden sm:inline-flex items-center gap-2 rounded-xl bg-white text-graphite text-sm font-bold px-4 py-2.5 hover:shadow-glow-sm hover:-translate-y-0.5 transition-all">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>Написать в WhatsApp
+        </a>
+        <button id="burger" aria-label="Открыть меню" class="lg:hidden grid place-items-center w-10 h-10 rounded-xl border border-zinc-800 bg-card text-zinc-300 hover:text-white hover:border-zinc-600 transition-colors">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Мобильное меню -->
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-zinc-800/60 bg-graphite/95 backdrop-blur-xl">
+      <div class="px-6 py-5 space-y-4 text-sm">
+        <div class="space-y-1 text-zinc-400">
+          <p class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-zinc-500"></i>г. Барнаул, ул. Попова, 165Б</p>
+          <p class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4 text-zinc-500"></i>Пн–Пт: 10:00–19:00 | Сб: 10:00–14:00</p>
+        </div>
+        <nav class="grid gap-1 font-semibold text-zinc-200">
+          <a href="#services" class="mobile-link rounded-lg px-3 py-2.5 hover:bg-white/5">Услуги</a>
+          <a href="#calculator" class="mobile-link rounded-lg px-3 py-2.5 hover:bg-white/5">Калькулятор</a>
+          <a href="#works" class="mobile-link rounded-lg px-3 py-2.5 hover:bg-white/5">Наши работы</a>
+          <a href="#contacts" class="mobile-link rounded-lg px-3 py-2.5 hover:bg-white/5">Контакты</a>
+        </nav>
+        <a href="tel:+79059273868" class="flex items-center gap-2 font-semibold"><i data-lucide="phone" class="w-4 h-4 text-zinc-500"></i>+7 (905) 927-38-68</a>
+        <a href="https://wa.me/79020066777" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 rounded-xl bg-white text-graphite font-bold px-4 py-3">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>Написать в WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="pt-[73px] lg:pt-[121px]">
+<!-- ================= HERO ================= -->
+<section class="relative overflow-hidden">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 pt-10 pb-16 lg:pt-16 lg:pb-24 grid lg:grid-cols-2 gap-12 lg:gap-10 items-center">
+    <div class="reveal">
+      <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-zinc-800 bg-card/80 backdrop-blur px-4 py-2 text-[13px] text-zinc-300">
+        <span class="flex items-center gap-1.5">
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-400"></i>
+          <b class="text-white">Рейтинг 5.0</b>&nbsp;в 2ГИС (203 отзыва)
+        </span>
+        <span class="w-px h-3.5 bg-zinc-700"></span>
+        <span class="flex items-center gap-1.5"><i data-lucide="award" class="w-4 h-4 text-zinc-400"></i>Лауреат Премии 2ГИС</span>
+      </div>
+
+      <h1 class="mt-7 font-montserrat font-extrabold text-[34px] leading-[1.08] sm:text-5xl sm:leading-[1.06] lg:text-[56px] lg:leading-[1.04] tracking-tight">
+        Защита и преображение
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-zinc-300 to-zinc-500">вашего автомобиля</span>
+        в Барнауле
+      </h1>
+
+      <p class="mt-6 max-w-xl text-zinc-400 text-base sm:text-lg leading-relaxed">
+        Профессиональная оклейка антигравийной полиуретановой плёнкой, детейлинг-полировка, тонирование по ГОСТу и тюнинг внедорожников с гарантией.
+      </p>
+
+      <div class="mt-9 flex flex-col sm:flex-row gap-3.5">
+        <button data-scroll="#calculator"
+                class="btn-primary inline-flex items-center justify-center gap-2.5 rounded-2xl bg-white text-graphite font-bold px-7 py-4 hover:shadow-glow hover:-translate-y-0.5 transition-all">
+          <i data-lucide="calculator" class="w-5 h-5"></i>Рассчитать стоимость
+        </button>
+        <a href="https://t.me/+79020066777" target="_blank" rel="noopener"
+           class="inline-flex items-center justify-center gap-2.5 rounded-2xl border border-zinc-700 bg-card/60 backdrop-blur px-7 py-4 font-bold text-zinc-100 hover:border-white/50 hover:bg-card2 hover:-translate-y-0.5 transition-all">
+          <i data-lucide="send" class="w-5 h-5"></i>Записаться в Telegram
+        </a>
+      </div>
+
+      <div class="mt-10 grid grid-cols-3 max-w-md divide-x divide-zinc-800">
+        <div class="pr-4">
+          <p class="font-montserrat font-extrabold text-2xl sm:text-3xl">5.0<span class="text-amber-400 text-lg align-middle ml-1">★</span></p>
+          <p class="mt-1 text-xs text-zinc-500 leading-snug">рейтинг в 2ГИС</p>
+        </div>
+        <div class="px-4">
+          <p class="font-montserrat font-extrabold text-2xl sm:text-3xl">203</p>
+          <p class="mt-1 text-xs text-zinc-500 leading-snug">отзыва клиентов</p>
+        </div>
+        <div class="pl-4">
+          <p class="font-montserrat font-extrabold text-2xl sm:text-3xl">100%</p>
+          <p class="mt-1 text-xs text-zinc-500 leading-snug">гарантия на работы</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Карточка с фото -->
+    <div class="reveal relative" style="transition-delay:.15s">
+      <div class="absolute -inset-4 rounded-[2.5rem] bg-gradient-to-b from-white/[0.07] to-transparent blur-2xl"></div>
+      <div class="relative rounded-[2rem] overflow-hidden border border-zinc-800 shadow-card group">
+        <img src="hero.jpg" alt="Детейлинг-студия UPGRADE — тёплый бокс с LED-подсветкой" class="w-full h-[420px] sm:h-[500px] lg:h-[560px] object-cover object-center group-hover:scale-[1.03] transition-transform duration-[1.2s]">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-black/30"></div>
+        <div class="absolute top-4 right-4 flex items-center gap-1.5 rounded-full bg-black/50 backdrop-blur-md border border-white/15 px-3.5 py-2 text-xs font-semibold text-zinc-200">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>Барнаул · Попова, 165Б
+        </div>
+        <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
+          <div class="rounded-2xl bg-white/[0.08] backdrop-blur-xl border border-white/15 px-5 py-4 shadow-card">
+            <p class="flex items-center gap-2.5 font-bold text-sm sm:text-base">
+              <i data-lucide="car-front" class="w-5 h-5 text-zinc-300"></i>Работаем с авто любого класса
+            </p>
+            <p class="mt-1 text-xs text-zinc-400">от седана до премиум-внедорожника</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= БЕГУЩАЯ СТРОКА ================= -->
+<div class="marquee relative border-y border-zinc-800/70 bg-card/40 py-4 overflow-hidden">
+  <div class="marquee-track flex w-max items-center gap-10 whitespace-nowrap will-change-transform">
+    <span id="brands-a" class="flex items-center gap-10 font-montserrat font-bold tracking-[0.25em] text-zinc-600 text-sm"></span>
+    <span id="brands-b" class="flex items-center gap-10 font-montserrat font-bold tracking-[0.25em] text-zinc-600 text-sm" aria-hidden="true"></span>
+  </div>
+  <div class="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-graphite to-transparent"></div>
+  <div class="pointer-events-none absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-graphite to-transparent"></div>
+</div>
+<!-- ================= УСЛУГИ ================= -->
+<section id="services" class="scroll-mt-28 py-20 lg:py-28">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="reveal max-w-2xl">
+      <p class="font-montserrat font-bold tracking-[0.3em] text-xs text-zinc-500 uppercase">Наши услуги</p>
+      <h2 class="mt-3 font-montserrat font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-tight tracking-tight">Полный спектр детейлинга <span class="text-zinc-500">под ключ</span></h2>
+      <p class="mt-4 text-zinc-400">Работаем на профессиональных материалах в собственном тёплом боксе. Точная стоимость — после осмотра автомобиля.</p>
+    </div>
+
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- 1 -->
+      <article class="reveal group relative rounded-3xl border border-zinc-800 bg-card p-7 hover:border-zinc-600 hover:shadow-glow-sm hover:-translate-y-1.5 transition-all duration-300">
+        <span class="absolute top-6 right-6 font-montserrat font-extrabold text-zinc-800 group-hover:text-zinc-700 transition-colors text-sm">01</span>
+        <div class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-700 bg-card2 text-zinc-200 group-hover:text-white group-hover:shadow-glow-sm transition-all">
+          <i data-lucide="shield-check" class="w-6 h-6"></i>
+        </div>
+        <h3 class="mt-5 font-montserrat font-bold text-lg leading-snug">Оклейка полиуретановой плёнкой</h3>
+        <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">Зоны риска или весь кузов — защита от сколов, царапин и реагентов с сохранением лакокрасочного покрытия.</p>
+        <div class="mt-6 flex items-center justify-between gap-3">
+          <p class="font-montserrat font-extrabold text-xl">от 15 000 ₽</p>
+          <button class="service-btn inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 px-4 py-2.5 text-[13px] font-semibold text-zinc-300 hover:border-white/60 hover:text-white transition-all"
+                  data-service="Оклейка полиуретановой плёнкой" data-price="от 15 000 ₽"
+                  data-desc="Зоны риска или весь кузов — защита от сколов, царапин и реагентов.">Узнать точную цену</button>
+        </div>
+      </article>
+      <!-- 2 -->
+      <article class="reveal group relative rounded-3xl border border-zinc-800 bg-card p-7 hover:border-zinc-600 hover:shadow-glow-sm hover:-translate-y-1.5 transition-all duration-300" style="transition-delay:.06s">
+        <span class="absolute top-6 right-6 font-montserrat font-extrabold text-zinc-800 group-hover:text-zinc-700 transition-colors text-sm">02</span>
+        <div class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-700 bg-card2 text-zinc-200 group-hover:text-white group-hover:shadow-glow-sm transition-all">
+          <i data-lucide="sparkles" class="w-6 h-6"></i>
+        </div>
+        <h3 class="mt-5 font-montserrat font-bold text-lg leading-snug">Детейлинг-полировка и керамика</h3>
+        <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">Удаление рисок и голограмм, зеркальный блеск и долговечное керамическое покрытие кузова.</p>
+        <div class="mt-6 flex items-center justify-between gap-3">
+          <p class="font-montserrat font-extrabold text-xl">от 12 000 ₽</p>
+          <button class="service-btn inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 px-4 py-2.5 text-[13px] font-semibold text-zinc-300 hover:border-white/60 hover:text-white transition-all"
+                  data-service="Детейлинг-полировка и керамика" data-price="от 12 000 ₽"
+                  data-desc="Удаление рисок и голограмм, зеркальный блеск + керамическое покрытие.">Узнать точную цену</button>
+        </div>
+      </article>
+      <!-- 3 -->
+      <article class="reveal group relative rounded-3xl border border-zinc-800 bg-card p-7 hover:border-zinc-600 hover:shadow-glow-sm hover:-translate-y-1.5 transition-all duration-300" style="transition-delay:.12s">
+        <span class="absolute top-6 right-6 font-montserrat font-extrabold text-zinc-800 group-hover:text-zinc-700 transition-colors text-sm">03</span>
+        <div class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-700 bg-card2 text-zinc-200 group-hover:text-white group-hover:shadow-glow-sm transition-all">
+          <i data-lucide="sun-dim" class="w-6 h-6"></i>
+        </div>
+        <h3 class="mt-5 font-montserrat font-bold text-lg leading-snug">Тонирование автостёкол</h3>
+        <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">Атермальная и классическая плёнка. Тонирование по ГОСТу с гарантией на материал и работу.</p>
+        <div class="mt-6 flex items-center justify-between gap-3">
+          <p class="font-montserrat font-extrabold text-xl">от 3 500 ₽</p>
+          <button class="service-btn inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 px-4 py-2.5 text-[13px] font-semibold text-zinc-300 hover:border-white/60 hover:text-white transition-all"
+                  data-service="Тонирование автостёкол" data-price="от 3 500 ₽"
+                  data-desc="Атермальная и классическая плёнка, тонирование по ГОСТу.">Узнать точную цену</button>
+        </div>
+      </article>
+      <!-- 4 -->
+      <article class="reveal group relative rounded-3xl border border-zinc-800 bg-card p-7 hover:border-zinc-600 hover:shadow-glow-sm hover:-translate-y-1.5 transition-all duration-300" style="transition-delay:.06s">
+        <span class="absolute top-6 right-6 font-montserrat font-extrabold text-zinc-800 group-hover:text-zinc-700 transition-colors text-sm">04</span>
+        <div class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-700 bg-card2 text-zinc-200 group-hover:text-white group-hover:shadow-glow-sm transition-all">
+          <i data-lucide="volume-x" class="w-6 h-6"></i>
+        </div>
+        <h3 class="mt-5 font-montserrat font-bold text-lg leading-snug">Шумоизоляция салона</h3>
+        <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">Комфортная тишина в салоне: двери, пол, арки и потолок. Современные вибро- и шумопоглощающие материалы.</p>
+        <div class="mt-6 flex items-center justify-between gap-3">
+          <p class="font-montserrat font-extrabold text-xl">от 25 000 ₽</p>
+          <button class="service-btn inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 px-4 py-2.5 text-[13px] font-semibold text-zinc-300 hover:border-white/60 hover:text-white transition-all"
+                  data-service="Шумоизоляция салона" data-price="от 25 000 ₽"
+                  data-desc="Двери, пол, арки и потолок — тишина и комфорт в салоне.">Узнать точную цену</button>
+        </div>
+      </article>
+      <!-- 5 -->
+      <article class="reveal group relative rounded-3xl border border-zinc-800 bg-card p-7 hover:border-zinc-600 hover:shadow-glow-sm hover:-translate-y-1.5 transition-all duration-300" style="transition-delay:.12s">
+        <span class="absolute top-6 right-6 font-montserrat font-extrabold text-zinc-800 group-hover:text-zinc-700 transition-colors text-sm">05</span>
+        <div class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-700 bg-card2 text-zinc-200 group-hover:text-white group-hover:shadow-glow-sm transition-all">
+          <i data-lucide="wrench" class="w-6 h-6"></i>
+        </div>
+        <h3 class="mt-5 font-montserrat font-bold text-lg leading-snug">Тюнинг внедорожников и антихром</h3>
+        <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">Обвесы, пороги, силовые элементы и аккуратное чернение хрома — индивидуальный стиль вашего авто.</p>
+        <div class="mt-6 flex items-center justify-between gap-3">
+          <p class="font-montserrat font-extrabold text-xl">от 8 000 ₽</p>
+          <button class="service-btn inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 px-4 py-2.5 text-[13px] font-semibold text-zinc-300 hover:border-white/60 hover:text-white transition-all"
+                  data-service="Тюнинг внедорожников и антихром" data-price="от 8 000 ₽"
+                  data-desc="Обвесы, пороги, силовые элементы и чернение хрома.">Узнать точную цену</button>
+        </div>
+      </article>
+      <!-- 6 -->
+      <article class="reveal group relative rounded-3xl border border-zinc-800 bg-card p-7 hover:border-zinc-600 hover:shadow-glow-sm hover:-translate-y-1.5 transition-all duration-300" style="transition-delay:.18s">
+        <span class="absolute top-6 right-6 font-montserrat font-extrabold text-zinc-800 group-hover:text-zinc-700 transition-colors text-sm">06</span>
+        <div class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-700 bg-card2 text-zinc-200 group-hover:text-white group-hover:shadow-glow-sm transition-all">
+          <i data-lucide="gem" class="w-6 h-6"></i>
+        </div>
+        <h3 class="mt-5 font-montserrat font-bold text-lg leading-snug">Предпродажная подготовка и уход</h3>
+        <p class="mt-2.5 text-sm text-zinc-400 leading-relaxed">Приведём автомобиль в идеальное состояние перед продажей — быстро, качественно и выгодно.</p>
+        <div class="mt-6 flex items-center justify-between gap-3">
+          <p class="font-montserrat font-extrabold text-xl">от 7 000 ₽</p>
+          <button class="service-btn inline-flex items-center gap-1.5 rounded-xl border border-zinc-700 px-4 py-2.5 text-[13px] font-semibold text-zinc-300 hover:border-white/60 hover:text-white transition-all"
+                  data-service="Предпродажная подготовка и уход" data-price="от 7 000 ₽"
+                  data-desc="Комплексная подготовка автомобиля к продаже.">Узнать точную цену</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- ================= КАЛЬКУЛЯТОР ================= -->
+<section id="calculator" class="scroll-mt-28 py-20 lg:py-28 relative">
+  <div class="absolute inset-0 -z-10 bg-gradient-to-b from-transparent via-white/[0.02] to-transparent"></div>
+  <div class="mx-auto max-w-5xl px-4 sm:px-6">
+    <div class="reveal text-center max-w-2xl mx-auto">
+      <p class="font-montserrat font-bold tracking-[0.3em] text-xs text-zinc-500 uppercase">Калькулятор</p>
+      <h2 class="mt-3 font-montserrat font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-tight tracking-tight">Рассчитайте стоимость <span class="text-zinc-500">за 3 шага</span></h2>
+      <p class="mt-4 text-zinc-400">Выберите класс автомобиля и услуги — получите примерную стоимость сразу на экране.</p>
+    </div>
+
+    <div class="reveal mt-12 rounded-[2rem] border border-zinc-800 bg-card/80 backdrop-blur p-6 sm:p-10 shadow-card" style="transition-delay:.1s">
+      <!-- Индикатор шагов -->
+      <div class="flex items-center justify-center gap-2 sm:gap-4" id="quiz-steps">
+        <div class="flex items-center gap-2 sm:gap-3" data-step-ind="1">
+          <span class="quiz-dot grid place-items-center w-8 h-8 rounded-full border border-zinc-700 bg-card2 text-xs font-bold text-zinc-400 transition-all">1</span>
+          <span class="hidden sm:block text-xs font-semibold text-zinc-500">Класс авто</span>
+        </div>
+        <span class="h-px w-6 sm:w-12 bg-zinc-800 transition-colors" data-step-line="1"></span>
+        <div class="flex items-center gap-2 sm:gap-3" data-step-ind="2">
+          <span class="quiz-dot grid place-items-center w-8 h-8 rounded-full border border-zinc-700 bg-card2 text-xs font-bold text-zinc-400 transition-all">2</span>
+          <span class="hidden sm:block text-xs font-semibold text-zinc-500">Услуги</span>
+        </div>
+        <span class="h-px w-6 sm:w-12 bg-zinc-800 transition-colors" data-step-line="2"></span>
+        <div class="flex items-center gap-2 sm:gap-3" data-step-ind="3">
+          <span class="quiz-dot grid place-items-center w-8 h-8 rounded-full border border-zinc-700 bg-card2 text-xs font-bold text-zinc-400 transition-all">3</span>
+          <span class="hidden sm:block text-xs font-semibold text-zinc-500">Расчёт</span>
+        </div>
+      </div>
+
+      <!-- Шаг 1 -->
+      <div class="quiz-panel" data-panel="1">
+        <h3 class="mt-9 text-center font-montserrat font-bold text-xl sm:text-2xl">Какой у вас автомобиль?</h3>
+        <div class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 text-center" data-class="sedan" data-label="Седан">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <i data-lucide="car" class="w-8 h-8 mx-auto text-zinc-300"></i>
+            <p class="mt-3 font-bold text-sm sm:text-base">Седан</p>
+          </div>
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 text-center" data-class="crossover" data-label="Кроссовер">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <i data-lucide="car-front" class="w-8 h-8 mx-auto text-zinc-300"></i>
+            <p class="mt-3 font-bold text-sm sm:text-base">Кроссовер</p>
+          </div>
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 text-center" data-class="suv" data-label="Внедорожник">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <i data-lucide="truck" class="w-8 h-8 mx-auto text-zinc-300"></i>
+            <p class="mt-3 font-bold text-sm sm:text-base">Внедорожник</p>
+          </div>
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 text-center" data-class="premium" data-label="Премиум">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <i data-lucide="crown" class="w-8 h-8 mx-auto text-zinc-300"></i>
+            <p class="mt-3 font-bold text-sm sm:text-base">Премиум</p>
+          </div>
+        </div>
+        <p class="quiz-error mt-5 hidden text-center text-sm text-amber-400/90"></p>
+      </div>
+
+      <!-- Шаг 2 -->
+      <div class="quiz-panel hidden" data-panel="2">
+        <h3 class="mt-9 text-center font-montserrat font-bold text-xl sm:text-2xl">Что вас интересует?</h3>
+        <p class="mt-2 text-center text-sm text-zinc-500">Можно выбрать несколько вариантов</p>
+        <div class="mt-8 grid sm:grid-cols-2 gap-3.5 max-w-2xl mx-auto">
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 flex items-center gap-4" data-svc="film" data-label="Оклейка плёнкой">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <span class="grid place-items-center w-11 h-11 rounded-xl border border-zinc-700 bg-card shrink-0"><i data-lucide="layers" class="w-5 h-5 text-zinc-300"></i></span>
+            <span>
+              <span class="block font-bold text-sm sm:text-base">Оклейка плёнкой</span>
+              <span class="block text-xs text-zinc-500 mt-0.5">полиуретан, зоны риска / кузов</span>
+            </span>
+          </div>
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 flex items-center gap-4" data-svc="tint" data-label="Тонировка">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <span class="grid place-items-center w-11 h-11 rounded-xl border border-zinc-700 bg-card shrink-0"><i data-lucide="moon" class="w-5 h-5 text-zinc-300"></i></span>
+            <span>
+              <span class="block font-bold text-sm sm:text-base">Тонировка</span>
+              <span class="block text-xs text-zinc-500 mt-0.5">атермальная и классическая</span>
+            </span>
+          </div>
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 flex items-center gap-4" data-svc="polish" data-label="Полировка и керамика">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <span class="grid place-items-center w-11 h-11 rounded-xl border border-zinc-700 bg-card shrink-0"><i data-lucide="sparkles" class="w-5 h-5 text-zinc-300"></i></span>
+            <span>
+              <span class="block font-bold text-sm sm:text-base">Полировка и керамика</span>
+              <span class="block text-xs text-zinc-500 mt-0.5">детейлинг, блеск, защита</span>
+            </span>
+          </div>
+          <div class="quiz-opt relative rounded-2xl border border-zinc-800 bg-card2 p-5 flex items-center gap-4" data-svc="tuning" data-label="Тюнинг и антихром">
+            <span class="quiz-check absolute top-3 right-3 grid place-items-center w-5 h-5 rounded-full bg-white text-graphite"><i data-lucide="check" class="w-3.5 h-3.5"></i></span>
+            <span class="grid place-items-center w-11 h-11 rounded-xl border border-zinc-700 bg-card shrink-0"><i data-lucide="wrench" class="w-5 h-5 text-zinc-300"></i></span>
+            <span>
+              <span class="block font-bold text-sm sm:text-base">Тюнинг и антихром</span>
+              <span class="block text-xs text-zinc-500 mt-0.5">обвесы, чернение хрома</span>
+            </span>
+          </div>
+        </div>
+        <p class="quiz-error mt-5 hidden text-center text-sm text-amber-400/90"></p>
+      </div>
+
+      <!-- Шаг 3 -->
+      <div class="quiz-panel hidden" data-panel="3">
+        <h3 class="mt-9 text-center font-montserrat font-bold text-xl sm:text-2xl">Ваш предварительный расчёт</h3>
+        <div class="mt-8 max-w-xl mx-auto rounded-2xl border border-zinc-800 bg-card2 p-6 sm:p-7">
+          <div id="quiz-result" class="space-y-3 text-sm"></div>
+          <div class="mt-5 pt-5 border-t border-zinc-800 flex items-end justify-between gap-4">
+            <p class="text-zinc-400 text-sm">Примерная стоимость<br><span class="text-xs text-zinc-600">точную цену назовём после осмотра</span></p>
+            <p id="quiz-total" class="font-montserrat font-extrabold text-2xl sm:text-3xl text-right"></p>
+          </div>
+        </div>
+        <div class="mt-6 max-w-xl mx-auto">
+          <label for="quiz-phone" class="block text-sm font-semibold text-zinc-300 mb-2">Телефон для связи</label>
+          <input id="quiz-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__"
+                 class="field w-full px-5 py-4 text-white text-base">
+          <p id="quiz-phone-error" class="hidden mt-2 text-sm text-amber-400/90">Пожалуйста, укажите корректный номер телефона.</p>
+          <div class="mt-4 grid sm:grid-cols-2 gap-3.5">
+            <button id="quiz-send-wa" class="btn-primary inline-flex items-center justify-center gap-2.5 rounded-2xl bg-white text-graphite font-bold px-6 py-4 hover:shadow-glow hover:-translate-y-0.5 transition-all">
+              <i data-lucide="message-circle" class="w-5 h-5"></i>Отправить в WhatsApp
+            </button>
+            <button id="quiz-send-tg" class="inline-flex items-center justify-center gap-2.5 rounded-2xl border border-zinc-700 bg-card2 px-6 py-4 font-bold text-zinc-100 hover:border-white/50 hover:-translate-y-0.5 transition-all">
+              <i data-lucide="send" class="w-5 h-5"></i>Отправить в Telegram
+            </button>
+          </div>
+          <p class="mt-4 text-center text-xs text-zinc-600">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+        </div>
+      </div>
+
+      <!-- Навигация -->
+      <div class="mt-9 flex items-center justify-center gap-3">
+        <button id="quiz-prev" class="hidden inline-flex items-center gap-2 rounded-xl border border-zinc-700 px-6 py-3 text-sm font-semibold text-zinc-300 hover:border-white/50 hover:text-white transition-all">
+          <i data-lucide="chevron-left" class="w-4 h-4"></i>Назад
+        </button>
+        <button id="quiz-next" class="btn-primary inline-flex items-center gap-2 rounded-xl bg-white text-graphite px-8 py-3 text-sm font-bold hover:shadow-glow-sm hover:-translate-y-0.5 transition-all">
+          Далее<i data-lucide="chevron-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= ГАЛЕРЕЯ ================= -->
+<section id="works" class="scroll-mt-28 py-20 lg:py-28">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="reveal flex flex-wrap items-end justify-between gap-6">
+      <div class="max-w-2xl">
+        <p class="font-montserrat font-bold tracking-[0.3em] text-xs text-zinc-500 uppercase">Портфолио</p>
+        <h2 class="mt-3 font-montserrat font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-tight tracking-tight">Наши работы <span class="text-zinc-500">в Барнауле</span></h2>
+        <p class="mt-4 text-zinc-400">Каждый автомобиль — наша визитная карточка. Нажмите на фото, чтобы рассмотреть работу ближе.</p>
+      </div>
+      <a href="https://wa.me/79020066777?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D1%82%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%B6%D0%B5%20%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 rounded-xl border border-zinc-700 px-5 py-3 text-sm font-semibold text-zinc-300 hover:border-white/50 hover:text-white transition-all">
+        Хочу такой же результат<i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+
+    <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <!-- work1 -->
+      <figure class="reveal work-card group relative rounded-3xl overflow-hidden border border-zinc-800 cursor-zoom-in hover:border-zinc-600 hover:shadow-glow-sm transition-all duration-300"
+              data-img="work1.jpg" data-caption="Porsche Macan — комплексный детейлинг и защита кузова">
+        <div class="aspect-[4/5] overflow-hidden">
+          <img src="work1.jpg" alt="Porsche Macan — комплексный детейлинг и защита кузова" loading="lazy"
+               class="w-full h-full object-cover object-center group-hover:scale-[1.05] transition-transform duration-[900ms]">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent pointer-events-none"></div>
+        <span class="absolute top-4 left-4 rounded-full bg-black/50 backdrop-blur-md border border-white/15 px-3.5 py-1.5 text-[11px] font-bold tracking-widest uppercase text-zinc-200">Porsche Macan</span>
+        <figcaption class="absolute bottom-0 inset-x-0 p-6">
+          <p class="font-montserrat font-bold text-lg leading-snug">Комплексный детейлинг и защита кузова</p>
+          <p class="mt-1.5 text-sm text-zinc-400">полиуретановая плёнка + детейлинг-полировка</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-300 opacity-0 -translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+            Смотреть работу<i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </figcaption>
+      </figure>
+
+      <!-- work2 -->
+      <figure class="reveal work-card group relative rounded-3xl overflow-hidden border border-zinc-800 cursor-zoom-in hover:border-zinc-600 hover:shadow-glow-sm transition-all duration-300 sm:translate-y-6"
+              data-img="work2.jpg" data-caption="Zeekr 009 — оклейка защитной плёнкой" style="transition-delay:.08s">
+        <div class="aspect-[4/5] overflow-hidden">
+          <img src="work2.jpg" alt="Zeekr 009 — оклейка защитной плёнкой" loading="lazy"
+               class="w-full h-full object-cover object-center group-hover:scale-[1.05] transition-transform duration-[900ms]">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent pointer-events-none"></div>
+        <span class="absolute top-4 left-4 rounded-full bg-black/50 backdrop-blur-md border border-white/15 px-3.5 py-1.5 text-[11px] font-bold tracking-widest uppercase text-zinc-200">Zeekr 009</span>
+        <figcaption class="absolute bottom-0 inset-x-0 p-6">
+          <p class="font-montserrat font-bold text-lg leading-snug">Оклейка защитной плёнкой</p>
+          <p class="mt-1.5 text-sm text-zinc-400">полная защита кузова полиуретаном</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-300 opacity-0 -translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+            Смотреть работу<i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </figcaption>
+      </figure>
+
+      <!-- work3 -->
+      <figure class="reveal work-card group relative rounded-3xl overflow-hidden border border-zinc-800 cursor-zoom-in hover:border-zinc-600 hover:shadow-glow-sm transition-all duration-300"
+              data-img="work3.jpg" data-caption="BMW 7 Series — детейлинг-химчистка и уход за салоном" style="transition-delay:.16s">
+        <div class="aspect-[4/5] overflow-hidden">
+          <img src="work3.jpg" alt="Детейлинг-химчистка и уход за салоном" loading="lazy"
+               class="w-full h-full object-cover object-center group-hover:scale-[1.05] transition-transform duration-[900ms]">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent pointer-events-none"></div>
+        <span class="absolute top-4 left-4 rounded-full bg-black/50 backdrop-blur-md border border-white/15 px-3.5 py-1.5 text-[11px] font-bold tracking-widest uppercase text-zinc-200">BMW 7 Series</span>
+        <figcaption class="absolute bottom-0 inset-x-0 p-6">
+          <p class="font-montserrat font-bold text-lg leading-snug">Детейлинг-химчистка и уход за салоном</p>
+          <p class="mt-1.5 text-sm text-zinc-400">глубокая чистка текстиля и кожи, уход за пластиком</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-300 opacity-0 -translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+            Смотреть работу<i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </figcaption>
+      </figure>
+
+      <!-- work4 -->
+      <figure class="reveal work-card group relative rounded-3xl overflow-hidden border border-zinc-800 cursor-zoom-in hover:border-zinc-600 hover:shadow-glow-sm transition-all duration-300 sm:translate-y-6"
+              data-img="work4.jpg" data-caption="Подготовка и тюнинг внедорожников" style="transition-delay:.24s">
+        <div class="aspect-[4/5] overflow-hidden">
+          <img src="work4.jpg" alt="Подготовка и тюнинг внедорожников" loading="lazy"
+               class="w-full h-full object-cover object-center group-hover:scale-[1.05] transition-transform duration-[900ms]">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/15 to-transparent pointer-events-none"></div>
+        <span class="absolute top-4 left-4 rounded-full bg-black/50 backdrop-blur-md border border-white/15 px-3.5 py-1.5 text-[11px] font-bold tracking-widest uppercase text-zinc-200">Внедорожник</span>
+        <figcaption class="absolute bottom-0 inset-x-0 p-6">
+          <p class="font-montserrat font-bold text-lg leading-snug">Подготовка и тюнинг внедорожников</p>
+          <p class="mt-1.5 text-sm text-zinc-400">антихром, защита кузова и внедорожный тюнинг</p>
+          <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-300 opacity-0 -translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+            Смотреть работу<i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ДОВЕРИЕ И ОПЛАТА ================= -->
+<section class="py-20 lg:py-28 border-t border-zinc-800/60 bg-card/30">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="reveal max-w-2xl">
+      <p class="font-montserrat font-bold tracking-[0.3em] text-xs text-zinc-500 uppercase">Почему нам доверяют</p>
+      <h2 class="mt-3 font-montserrat font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-tight tracking-tight">Доверие, качество <span class="text-zinc-500">и удобная оплата</span></h2>
+    </div>
+
+    <div class="mt-12 grid md:grid-cols-3 gap-5">
+      <div class="reveal rounded-3xl border border-zinc-800 bg-card p-8 hover:border-zinc-600 transition-colors">
+        <div class="flex items-center gap-1.5">
+          <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+          <i data-lucide="star" class="w-5 h-5 fill-amber-400 text-amber-400"></i>
+        </div>
+        <p class="mt-5 font-montserrat font-extrabold text-4xl">5.0</p>
+        <p class="mt-2 text-zinc-400">Рейтинг в 2ГИС на основе <b class="text-zinc-200">203 отзывов</b> реальных клиентов</p>
+        <span class="mt-5 inline-flex items-center gap-2 rounded-full border border-zinc-700 bg-card2 px-4 py-2 text-xs font-semibold text-zinc-300">
+          <i data-lucide="award" class="w-4 h-4 text-zinc-400"></i>Лауреат Премии 2ГИС
+        </span>
+      </div>
+
+      <div class="reveal rounded-3xl border border-zinc-800 bg-card p-8 hover:border-zinc-600 transition-colors" style="transition-delay:.08s">
+        <i data-lucide="credit-card" class="w-9 h-9 text-zinc-300"></i>
+        <h3 class="mt-5 font-montserrat font-bold text-xl">Оплата любым удобным способом</h3>
+        <p class="mt-2 text-zinc-400 text-sm leading-relaxed">Принимаем все популярные способы оплаты — выбирайте, что удобно вам:</p>
+        <ul class="mt-5 grid grid-cols-2 gap-2.5 text-sm">
+          <li class="flex items-center gap-2 rounded-xl border border-zinc-800 bg-card2 px-3 py-2.5"><i data-lucide="credit-card" class="w-4 h-4 text-zinc-400"></i>Картой</li>
+          <li class="flex items-center gap-2 rounded-xl border border-zinc-800 bg-card2 px-3 py-2.5"><i data-lucide="qr-code" class="w-4 h-4 text-zinc-400"></i>По QR-коду</li>
+          <li class="flex items-center gap-2 rounded-xl border border-zinc-800 bg-card2 px-3 py-2.5"><i data-lucide="banknote" class="w-4 h-4 text-zinc-400"></i>Наличными</li>
+          <li class="flex items-center gap-2 rounded-xl border border-zinc-800 bg-card2 px-3 py-2.5"><i data-lucide="smartphone" class="w-4 h-4 text-zinc-400"></i>Перевод</li>
+          <li class="col-span-2 flex items-center gap-2 rounded-xl border border-zinc-800 bg-card2 px-3 py-2.5"><i data-lucide="landmark" class="w-4 h-4 text-zinc-400"></i>Оплата через банк</li>
+        </ul>
+      </div>
+
+      <div class="reveal rounded-3xl border border-zinc-800 bg-card p-8 hover:border-zinc-600 transition-colors" style="transition-delay:.16s">
+        <i data-lucide="map-pin" class="w-9 h-9 text-zinc-300"></i>
+        <h3 class="mt-5 font-montserrat font-bold text-xl">Собственная тёплая студия</h3>
+        <p class="mt-2 text-zinc-400 text-sm leading-relaxed">Работаем в собственном отапливаемом боксе с LED-освещением — вашему авто комфортно в любой сезон.</p>
+        <div class="mt-5 flex items-center gap-2 rounded-xl border border-zinc-800 bg-card2 px-4 py-3 text-sm font-semibold text-zinc-200">
+          <i data-lucide="map-pin" class="w-4 h-4 text-zinc-400"></i>г. Барнаул, ул. Попова, 165Б
+        </div>
+        <div class="mt-2.5 flex items-center gap-2 rounded-xl border border-zinc-800 bg-card2 px-4 py-3 text-sm text-zinc-300">
+          <i data-lucide="clock" class="w-4 h-4 text-zinc-400"></i>Пн–Пт: 10:00–19:00 · Сб: 10:00–14:00
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= КОНТАКТЫ И КАРТА ================= -->
+<section id="contacts" class="scroll-mt-28 py-20 lg:py-28 border-t border-zinc-800/60">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6">
+    <div class="reveal max-w-2xl">
+      <p class="font-montserrat font-bold tracking-[0.3em] text-xs text-zinc-500 uppercase">Контакты</p>
+      <h2 class="mt-3 font-montserrat font-extrabold text-3xl sm:text-4xl lg:text-[42px] leading-tight tracking-tight">Как нас найти <span class="text-zinc-500">в Барнауле</span></h2>
+    </div>
+
+    <div class="mt-12 grid lg:grid-cols-5 gap-5">
+      <div class="reveal lg:col-span-2 rounded-3xl border border-zinc-800 bg-card p-7 sm:p-8 flex flex-col">
+        <h3 class="font-montserrat font-bold text-xl">UPGRADE DETAILING</h3>
+        <p class="mt-1.5 text-sm text-zinc-500">детейлинг-студия полного цикла</p>
+
+        <div class="mt-7 space-y-3">
+          <a href="https://2gis.ru/barnaul/search/%D0%A3%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B0%20165%D0%91" target="_blank" rel="noopener"
+             class="flex items-center gap-4 rounded-2xl border border-zinc-800 bg-card2 p-4 hover:border-zinc-600 transition-colors group">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-white/5 border border-zinc-700 shrink-0"><i data-lucide="map-pin" class="w-5 h-5 text-zinc-300"></i></span>
+            <span>
+              <span class="block text-xs text-zinc-500">Адрес</span>
+              <span class="block font-semibold text-sm sm:text-base group-hover:text-white transition-colors">г. Барнаул, ул. Попова, 165Б</span>
+            </span>
+          </a>
+          <a href="tel:+79059273868"
+             class="flex items-center gap-4 rounded-2xl border border-zinc-800 bg-card2 p-4 hover:border-zinc-600 transition-colors group">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-white/5 border border-zinc-700 shrink-0"><i data-lucide="phone" class="w-5 h-5 text-zinc-300"></i></span>
+            <span>
+              <span class="block text-xs text-zinc-500">Телефон</span>
+              <span class="block font-semibold text-sm sm:text-base group-hover:text-white transition-colors">+7 (905) 927-38-68</span>
+            </span>
+          </a>
+          <div class="flex items-center gap-4 rounded-2xl border border-zinc-800 bg-card2 p-4">
+            <span class="grid place-items-center w-11 h-11 rounded-xl bg-white/5 border border-zinc-700 shrink-0"><i data-lucide="clock" class="w-5 h-5 text-zinc-300"></i></span>
+            <span>
+              <span class="block text-xs text-zinc-500">График работы</span>
+              <span class="block font-semibold text-sm sm:text-base">Пн–Пт: 10:00–19:00 · Сб: 10:00–14:00</span>
+            </span>
+          </div>
+        </div>
+
+        <p class="mt-7 text-sm font-semibold text-zinc-300">Мы в мессенджерах и соцсетях:</p>
+        <div class="mt-3.5 flex gap-3">
+          <a href="https://vk.com/upgrade122" target="_blank" rel="noopener" aria-label="ВКонтакте"
+             class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-800 bg-card2 text-zinc-300 hover:text-white hover:border-white/50 hover:-translate-y-0.5 hover:shadow-glow-sm transition-all">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M13.16 17.93c-5.61 0-8.81-3.85-8.95-10.3h2.81c.1 4.72 2.18 6.7 3.83 7.11V7.63h2.64v4.07c1.63-.18 3.35-2.01 3.93-4.07h2.64c-.44 2.5-2.27 4.34-3.57 5.1 1.3.61 3.4 2.21 4.13 5.2h-2.91c-.53-1.66-2.09-2.95-4.22-3.16v3.16h-.33z"/></svg>
+          </a>
+          <a href="https://wa.me/79020066777" target="_blank" rel="noopener" aria-label="WhatsApp"
+             class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-800 bg-card2 text-zinc-300 hover:text-white hover:border-white/50 hover:-translate-y-0.5 hover:shadow-glow-sm transition-all">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.12c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.15.83.84-3.07-.2-.32a8.23 8.23 0 0 1-1.26-4.31c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.25-8.17 8.21zm4.54-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+          </a>
+          <a href="https://t.me/upgrade_detailing" target="_blank" rel="noopener" aria-label="Telegram"
+             class="grid place-items-center w-12 h-12 rounded-2xl border border-zinc-800 bg-card2 text-zinc-300 hover:text-white hover:border-white/50 hover:-translate-y-0.5 hover:shadow-glow-sm transition-all">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5"><path d="M21.94 4.6 19.02 19.2c-.22 1-.8 1.24-1.62.77l-4.47-3.3-2.16 2.08c-.24.24-.44.44-.9.44l.32-4.55 8.28-7.48c.36-.32-.08-.5-.56-.18L7.68 13.14l-4.4-1.38c-.96-.3-.98-.96.2-1.42L20.63 3.2c.8-.3 1.5.18 1.24 1.4h.07z"/></svg>
+          </a>
+        </div>
+
+        <a href="https://wa.me/79020066777?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81" target="_blank" rel="noopener"
+           class="btn-primary mt-7 inline-flex items-center justify-center gap-2.5 rounded-2xl bg-white text-graphite font-bold px-6 py-4 hover:shadow-glow hover:-translate-y-0.5 transition-all">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>Записаться на сервис
+        </a>
+      </div>
+
+      <div class="reveal lg:col-span-3 rounded-3xl border border-zinc-800 overflow-hidden shadow-card min-h-[380px] relative" style="transition-delay:.1s">
+        <iframe title="Карта проезда — г. Барнаул, ул. Попова, 165Б"
+                src="https://yandex.ru/map-widget/v1/?ll=83.6612097%2C53.3284037&z=17&pt=83.6612097,53.3284037,pm2wnm"
+                class="absolute inset-0 w-full h-full" frameborder="0" allowfullscreen loading="lazy"></iframe>
+        <div class="absolute bottom-4 left-4 rounded-2xl bg-black/60 backdrop-blur-xl border border-white/15 px-5 py-3.5 pointer-events-none">
+          <p class="flex items-center gap-2 text-sm font-bold"><i data-lucide="map-pin" class="w-4 h-4 text-zinc-300"></i>ул. Попова, 165Б</p>
+          <p class="mt-0.5 text-xs text-zinc-400">тёплая студия · удобный заезд с улицы Попова</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= ФУТЕР ================= -->
+<footer class="border-t border-zinc-800/60 bg-card/30">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 py-14">
+    <div class="grid md:grid-cols-4 gap-10">
+      <div class="md:col-span-2">
+        <a href="#top" class="flex items-center gap-3 w-max group">
+          <span class="grid place-items-center w-10 h-10 rounded-xl bg-white text-graphite font-montserrat font-extrabold text-xl shadow-glow-sm group-hover:shadow-glow transition-shadow">U</span>
+          <span class="leading-none">
+            <span class="block font-montserrat font-extrabold tracking-wide text-base">UPGRADE</span>
+            <span class="block font-montserrat font-semibold tracking-[0.32em] text-[10px] text-zinc-500">DETAILING</span>
+          </span>
+        </a>
+        <p class="mt-5 max-w-sm text-sm text-zinc-500 leading-relaxed">Детейлинг-студия полного цикла в Барнауле: защита кузова полиуретаном, полировка, тонировка по ГОСТу, шумоизоляция и тюнинг внедорожников.</p>
+        <div class="mt-5 flex gap-3">
+          <a href="https://vk.com/upgrade122" target="_blank" rel="noopener" aria-label="ВКонтакте" class="grid place-items-center w-10 h-10 rounded-xl border border-zinc-800 bg-card2 text-zinc-400 hover:text-white hover:border-white/40 transition-all">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-[18px] h-[18px]"><path d="M13.16 17.93c-5.61 0-8.81-3.85-8.95-10.3h2.81c.1 4.72 2.18 6.7 3.83 7.11V7.63h2.64v4.07c1.63-.18 3.35-2.01 3.93-4.07h2.64c-.44 2.5-2.27 4.34-3.57 5.1 1.3.61 3.4 2.21 4.13 5.2h-2.91c-.53-1.66-2.09-2.95-4.22-3.16v3.16h-.33z"/></svg>
+          </a>
+          <a href="https://wa.me/79020066777" target="_blank" rel="noopener" aria-label="WhatsApp" class="grid place-items-center w-10 h-10 rounded-xl border border-zinc-800 bg-card2 text-zinc-400 hover:text-white hover:border-white/40 transition-all">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-[18px] h-[18px]"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.12c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.15.83.84-3.07-.2-.32a8.23 8.23 0 0 1-1.26-4.31c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.25-8.17 8.21zm4.54-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+          </a>
+          <a href="https://t.me/upgrade_detailing" target="_blank" rel="noopener" aria-label="Telegram" class="grid place-items-center w-10 h-10 rounded-xl border border-zinc-800 bg-card2 text-zinc-400 hover:text-white hover:border-white/40 transition-all">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="w-[18px] h-[18px]"><path d="M21.94 4.6 19.02 19.2c-.22 1-.8 1.24-1.62.77l-4.47-3.3-2.16 2.08c-.24.24-.44.44-.9.44l.32-4.55 8.28-7.48c.36-.32-.08-.5-.56-.18L7.68 13.14l-4.4-1.38c-.96-.3-.98-.96.2-1.42L20.63 3.2c.8-.3 1.5.18 1.24 1.4h.07z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <p class="font-montserrat font-bold text-sm tracking-wider uppercase text-zinc-300">Услуги</p>
+        <ul class="mt-4 space-y-2.5 text-sm text-zinc-500">
+          <li><a href="#services" class="hover:text-white transition-colors">Оклейка плёнкой</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Полировка и керамика</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Тонирование стёкол</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Шумоизоляция</a></li>
+          <li><a href="#services" class="hover:text-white transition-colors">Тюнинг и антихром</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-montserrat font-bold text-sm tracking-wider uppercase text-zinc-300">Контакты</p>
+        <ul class="mt-4 space-y-2.5 text-sm text-zinc-500">
+          <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5 shrink-0"></i>г. Барнаул, ул. Попова, 165Б</li>
+          <li><a href="tel:+79059273868" class="flex items-center gap-2 hover:text-white transition-colors"><i data-lucide="phone" class="w-4 h-4 shrink-0"></i>+7 (905) 927-38-68</a></li>
+          <li class="flex items-start gap-2"><i data-lucide="clock" class="w-4 h-4 mt-0.5 shrink-0"></i>Пн–Пт: 10:00–19:00<br>Сб: 10:00–14:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-12 pt-7 border-t border-zinc-800/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-zinc-600">
+      <p>© 2026 UPGRADE DETAILING — детейлинг-студия, Барнаул</p>
+      <p class="flex items-center gap-1.5"><i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400/80 text-amber-400/80"></i>Рейтинг 5.0 в 2ГИС · 203 отзыва</p>
+    </div>
+  </div>
+</footer>
+<!-- Плавающие кнопки связи -->
+<div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+  <a href="https://wa.me/79020066777?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%A3%20%D0%BC%D0%B5%D0%BD%D1%8F%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%20%D0%BF%D0%BE%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%D0%BC" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"
+     class="grid place-items-center w-14 h-14 rounded-2xl bg-[#1F1F26] border border-zinc-700 text-zinc-200 shadow-card hover:bg-[#25D366] hover:text-graphite hover:border-transparent hover:-translate-y-1 transition-all">
+    <svg viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.12c-1.5 0-2.97-.4-4.25-1.16l-.3-.18-3.15.83.84-3.07-.2-.32a8.23 8.23 0 0 1-1.26-4.31c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.25-8.17 8.21zm4.54-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.4-.12-.56.12-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.14.16 1.57.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+  </a>
+  <a href="https://t.me/+79020066777" target="_blank" rel="noopener" aria-label="Написать в Telegram"
+     class="grid place-items-center w-14 h-14 rounded-2xl bg-[#1F1F26] border border-zinc-700 text-zinc-200 shadow-card hover:bg-[#229ED9] hover:text-white hover:border-transparent hover:-translate-y-1 transition-all">
+    <svg viewBox="0 0 24 24" fill="currentColor" class="w-6 h-6"><path d="M21.94 4.6 19.02 19.2c-.22 1-.8 1.24-1.62.77l-4.47-3.3-2.16 2.08c-.24.24-.44.44-.9.44l.32-4.55 8.28-7.48c.36-.32-.08-.5-.56-.18L7.68 13.14l-4.4-1.38c-.96-.3-.98-.96.2-1.42L20.63 3.2c.8-.3 1.5.18 1.24 1.4h.07z"/></svg>
+  </a>
+</div>
+
+<!-- Модальное окно услуги -->
+<div id="service-modal" class="fixed inset-0 z-[60] hidden items-center justify-center p-4">
+  <div class="modal-overlay absolute inset-0 bg-black/75 backdrop-blur-sm"></div>
+  <div class="modal-panel relative w-full max-w-md rounded-3xl border border-zinc-700 bg-card p-7 sm:p-8 shadow-card">
+    <button class="modal-close absolute top-4 right-4 grid place-items-center w-9 h-9 rounded-xl border border-zinc-700 text-zinc-400 hover:text-white hover:border-white/40 transition-colors" aria-label="Закрыть">
+      <i data-lucide="x" class="w-[18px] h-[18px]"></i>
+    </button>
+    <p class="font-montserrat font-bold tracking-[0.25em] text-[11px] text-zinc-500 uppercase">Узнать точную цену</p>
+    <h3 id="modal-title" class="mt-2.5 font-montserrat font-extrabold text-xl leading-snug"></h3>
+    <p id="modal-desc" class="mt-2 text-sm text-zinc-400 leading-relaxed"></p>
+    <p id="modal-price" class="mt-3 font-montserrat font-extrabold text-2xl"></p>
+    <label class="block mt-6 text-sm font-semibold text-zinc-300 mb-2" for="modal-phone">Ваш телефон — перезвоним и назовём точную цену</label>
+    <input id="modal-phone" type="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" class="field w-full px-5 py-3.5 text-white">
+    <p id="modal-phone-error" class="hidden mt-2 text-sm text-amber-400/90">Укажите корректный номер телефона.</p>
+    <button id="modal-send" class="btn-primary mt-4 w-full inline-flex items-center justify-center gap-2.5 rounded-2xl bg-white text-graphite font-bold px-6 py-4 hover:shadow-glow transition-all">
+      <i data-lucide="message-circle" class="w-5 h-5"></i>Отправить заявку в WhatsApp
+    </button>
+    <p class="mt-3.5 text-center text-xs text-zinc-600">Заявка бесплатна и ни к чему не обязывает</p>
+  </div>
+</div>
+
+<!-- Лайтбокс -->
+<div id="lightbox" class="fixed inset-0 z-[70] hidden items-center justify-center p-4 sm:p-8">
+  <div class="lightbox-overlay absolute inset-0 bg-black/90 backdrop-blur-sm"></div>
+  <figure class="lightbox-panel relative max-w-3xl w-full">
+    <img id="lightbox-img" src="" alt="" class="w-full max-h-[78vh] object-contain rounded-2xl border border-zinc-800 shadow-card">
+    <figcaption id="lightbox-caption" class="mt-4 text-center text-sm text-zinc-400"></figcaption>
+    <button class="lightbox-close absolute -top-3 -right-3 grid place-items-center w-10 h-10 rounded-full bg-white text-graphite hover:scale-105 transition-transform" aria-label="Закрыть">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+  </figure>
+</div>
+
+<!-- Уведомления -->
+<div id="toast-container" class="fixed top-24 right-4 left-4 sm:left-auto sm:right-6 z-[80] flex flex-col items-end gap-3 pointer-events-none"></div>
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- Иконки Lucide ---------- */
+  function refreshIcons() {
+    if (window.lucide && typeof window.lucide.createIcons === 'function') {
+      window.lucide.createIcons();
+    }
+  }
+  document.addEventListener('DOMContentLoaded', refreshIcons);
+
+  /* ---------- Шапка при скролле ---------- */
+  var header = document.getElementById('header');
+  function onScrollHeader() {
+    if (window.scrollY > 12) {
+      header.classList.add('border-zinc-800', 'shadow-card');
+    } else {
+      header.classList.remove('border-zinc-800', 'shadow-card');
+    }
+  }
+  window.addEventListener('scroll', onScrollHeader, { passive: true });
+  onScrollHeader();
+
+  /* ---------- Мобильное меню ---------- */
+  var burger = document.getElementById('burger');
+  var mobileMenu = document.getElementById('mobile-menu');
+  function closeMobileMenu() {
+    mobileMenu.classList.add('hidden');
+    burger.innerHTML = '<i data-lucide="menu" class="w-5 h-5"></i>';
+    refreshIcons();
+  }
+  burger.addEventListener('click', function () {
+    var isHidden = mobileMenu.classList.toggle('hidden');
+    burger.innerHTML = isHidden
+      ? '<i data-lucide="menu" class="w-5 h-5"></i>'
+      : '<i data-lucide="x" class="w-5 h-5"></i>';
+    refreshIcons();
+  });
+  document.querySelectorAll('.mobile-link').forEach(function (link) {
+    link.addEventListener('click', closeMobileMenu);
+  });
+
+  /* ---------- Плавный скролл по data-scroll ---------- */
+  document.querySelectorAll('[data-scroll]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = document.querySelector(btn.getAttribute('data-scroll'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  /* ---------- Появление при скролле ---------- */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('visible'); });
+  }
+
+  /* ---------- Бегущая строка брендов ---------- */
+  var brands = ['PORSCHE', 'BMW', 'MERCEDES-BENZ', 'TOYOTA', 'LEXUS', 'ZEEKR', 'AUDI', 'RANGE ROVER', 'VOLKSWAGEN', 'GEELY', 'HYUNDAI', 'KIA'];
+  var brandHTML = brands.map(function (b) {
+    return '<span class="flex items-center gap-10"><span>' + b + '</span><span class="w-1 h-1 rounded-full bg-zinc-700"></span></span>';
+  }).join('');
+  document.getElementById('brands-a').innerHTML = brandHTML;
+  document.getElementById('brands-b').innerHTML = brandHTML;
+
+  /* ---------- Уведомления (toast) ---------- */
+  var toastContainer = document.getElementById('toast-container');
+  function showToast(title, message) {
+    var toast = document.createElement('div');
+    toast.className = 'toast pointer-events-auto w-full sm:w-[360px] rounded-2xl border border-zinc-700 bg-card/95 backdrop-blur-xl p-[18px] shadow-card flex items-start gap-3.5';
+    toast.innerHTML =
+      '<span class="grid place-items-center w-10 h-10 rounded-xl bg-white text-graphite shrink-0"><i data-lucide="check" class="w-5 h-5"></i></span>' +
+      '<span><span class="block font-bold text-sm">' + title + '</span>' +
+      '<span class="block mt-0.5 text-sm text-zinc-400 leading-snug">' + message + '</span></span>';
+    toastContainer.appendChild(toast);
+    refreshIcons();
+    setTimeout(function () {
+      toast.classList.add('hide');
+      setTimeout(function () { toast.remove(); }, 400);
+    }, 4200);
+  }
+
+  /* ---------- Валидация телефона ---------- */
+  function isValidPhone(value) {
+    var digits = value.replace(/\D/g, '');
+    return digits.length >= 10 && digits.length <= 15;
+  }
+
+  /* ================= 2 ЧАСТЬ: КВИЗ / МОДАЛКА / ЛАЙТБОКС ================= */
+
+  /* ---------- Квиз-калькулятор ---------- */
+  var WHATSAPP_PHONE = '79020066777';
+  var TELEGRAM_DIRECT_URL = 'https://t.me/+79020066777';
+
+  // Базовые цены услуг (₽), множители по классу авто
+  var SVC_PRICES = { film: 15000, tint: 3500, polish: 12000, tuning: 8000 };
+  var CLASS_MULTIPLIERS = { sedan: 1, crossover: 1.2, suv: 1.4, premium: 1.6 };
+
+  var quizState = { step: 1, carClass: null, carClassLabel: '', services: [] };
+  var quizPanels = document.querySelectorAll('.quiz-panel');
+  var quizNext = document.getElementById('quiz-next');
+  var quizPrev = document.getElementById('quiz-prev');
+  var quizPhone = document.getElementById('quiz-phone');
+  var quizPhoneError = document.getElementById('quiz-phone-error');
+
+  function fmtMoney(n) {
+    return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽';
+  }
+
+  function showQuizStep(step) {
+    quizState.step = step;
+    quizPanels.forEach(function (p) {
+      p.classList.toggle('hidden', p.getAttribute('data-panel') !== String(step));
+    });
+    document.querySelectorAll('[data-step-ind]').forEach(function (ind) {
+      var n = Number(ind.getAttribute('data-step-ind'));
+      var dot = ind.querySelector('.quiz-dot');
+      var label = ind.querySelector('span:last-child');
+      if (n < step) {
+        dot.className = 'quiz-dot grid place-items-center w-8 h-8 rounded-full bg-white text-graphite text-xs font-bold transition-all';
+        if (label) label.className = 'hidden sm:block text-xs font-semibold text-zinc-300';
+      } else if (n === step) {
+        dot.className = 'quiz-dot grid place-items-center w-8 h-8 rounded-full border border-white bg-white text-graphite text-xs font-bold transition-all';
+        if (label) label.className = 'hidden sm:block text-xs font-semibold text-white';
+      } else {
+        dot.className = 'quiz-dot grid place-items-center w-8 h-8 rounded-full border border-zinc-700 bg-card2 text-xs font-bold text-zinc-400 transition-all';
+        if (label) label.className = 'hidden sm:block text-xs font-semibold text-zinc-500';
+      }
+    });
+    document.querySelectorAll('[data-step-line]').forEach(function (line) {
+      var n = Number(line.getAttribute('data-step-line'));
+      line.className = 'h-px w-6 sm:w-12 transition-colors ' + (n < step ? 'bg-white' : 'bg-zinc-800');
+    });
+    quizPrev.classList.toggle('hidden', step === 1);
+    quizNext.classList.toggle('hidden', step === 3);
+    if (step === 3) renderQuizResult();
+  }
+
+  function quizPanelError(step, text) {
+    var panel = document.querySelector('.quiz-panel[data-panel="' + step + '"]');
+    var err = panel && panel.querySelector('.quiz-error');
+    if (!err) return;
+    if (text) {
+      err.textContent = text;
+      err.classList.remove('hidden');
+    } else {
+      err.classList.add('hidden');
+    }
+  }
+
+  // Выбор опций (шаг 1 — radio, шаг 2 — multi)
+  document.querySelectorAll('.quiz-panel[data-panel="1"] .quiz-opt').forEach(function (opt) {
+    opt.addEventListener('click', function () {
+      var panel = opt.closest('.quiz-panel');
+      panel.querySelectorAll('.quiz-opt').forEach(function (o) { o.classList.remove('selected'); });
+      opt.classList.add('selected');
+      quizState.carClass = opt.getAttribute('data-class');
+      quizState.carClassLabel = opt.getAttribute('data-label');
+      quizPanelError(1, null);
+    });
+  });
+  document.querySelectorAll('.quiz-panel[data-panel="2"] .quiz-opt').forEach(function (opt) {
+    opt.addEventListener('click', function () {
+      opt.classList.toggle('selected');
+      quizPanelError(2, null);
+    });
+  });
+
+  function calcTotal() {
+    var mult = CLASS_MULTIPLIERS[quizState.carClass] || 1;
+    var total = 0;
+    quizState.services.forEach(function (svc) {
+      total += (SVC_PRICES[svc.id] || 0) * mult;
+    });
+    return total;
+  }
+
+  function renderQuizResult() {
+    quizState.services = [];
+    document.querySelectorAll('.quiz-panel[data-panel="2"] .quiz-opt.selected').forEach(function (opt) {
+      quizState.services.push({ id: opt.getAttribute('data-svc'), label: opt.getAttribute('data-label') });
+    });
+    var rows = '<div class="flex items-center justify-between gap-4"><span class="text-zinc-400">Автомобиль</span><span class="font-bold text-white">' + quizState.carClassLabel + '</span></div>';
+    quizState.services.forEach(function (svc) {
+      var price = (SVC_PRICES[svc.id] || 0) * (CLASS_MULTIPLIERS[quizState.carClass] || 1);
+      rows += '<div class="flex items-center justify-between gap-4"><span class="text-zinc-400">' + svc.label + '</span><span class="font-bold text-white">' + fmtMoney(price) + '</span></div>';
+    });
+    document.getElementById('quiz-result').innerHTML = rows;
+    document.getElementById('quiz-total').textContent = fmtMoney(calcTotal());
+  }
+
+  quizNext.addEventListener('click', function () {
+    if (quizState.step === 1) {
+      if (!quizState.carClass) {
+        quizPanelError(1, 'Выберите класс автомобиля, чтобы продолжить.');
+        return;
+      }
+      showQuizStep(2);
+    } else if (quizState.step === 2) {
+      var any = document.querySelectorAll('.quiz-panel[data-panel="2"] .quiz-opt.selected').length > 0;
+      if (!any) {
+        quizPanelError(2, 'Выберите хотя бы одну услугу.');
+        return;
+      }
+      showQuizStep(3);
+    }
+  });
+  quizPrev.addEventListener('click', function () {
+    if (quizState.step === 3) showQuizStep(2);
+    else if (quizState.step === 2) showQuizStep(1);
+  });
+
+  function buildQuizMessage() {
+    var lines = ['Здравствуйте! Расчёт с сайта UPGRADE Detailing:', '— Автомобиль: ' + quizState.carClassLabel];
+    quizState.services.forEach(function (svc) {
+      lines.push('— Услуга: ' + svc.label);
+    });
+    lines.push('— Примерная стоимость: ' + fmtMoney(calcTotal()));
+    lines.push('— Телефон: ' + quizPhone.value.trim());
+    return lines.join('\n');
+  }
+
+  function sendQuiz(kind) {
+    if (!isValidPhone(quizPhone.value)) {
+      quizPhoneError.classList.remove('hidden');
+      quizPhone.focus();
+      return;
+    }
+    quizPhoneError.classList.add('hidden');
+    var text = encodeURIComponent(buildQuizMessage());
+    var url = kind === 'tg'
+      ? TELEGRAM_DIRECT_URL + '?text=' + text
+      : 'https://wa.me/' + WHATSAPP_PHONE + '?text=' + text;
+    window.open(url, '_blank', 'noopener');
+    showToast('Заявка отправлена!', 'Мы свяжемся с вами в ближайшее время.');
+  }
+
+  document.getElementById('quiz-send-wa').addEventListener('click', function () { sendQuiz('wa'); });
+  document.getElementById('quiz-send-tg').addEventListener('click', function () { sendQuiz('tg'); });
+  showQuizStep(1);
+
+  /* ---------- Модальное окно «Узнать точную цену» ---------- */
+  var serviceModal = document.getElementById('service-modal');
+  var modalTitle = document.getElementById('modal-title');
+  var modalDesc = document.getElementById('modal-desc');
+  var modalPrice = document.getElementById('modal-price');
+  var modalPhone = document.getElementById('modal-phone');
+  var modalPhoneError = document.getElementById('modal-phone-error');
+  var modalService = '';
+
+  function openServiceModal(btn) {
+    modalService = btn.getAttribute('data-service') || '';
+    modalTitle.textContent = modalService;
+    modalDesc.textContent = btn.getAttribute('data-desc') || '';
+    modalPrice.textContent = btn.getAttribute('data-price') || '';
+    modalPhone.value = '';
+    modalPhoneError.classList.add('hidden');
+    serviceModal.classList.remove('hidden');
+    serviceModal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeServiceModal() {
+    serviceModal.classList.add('hidden');
+    serviceModal.classList.remove('flex');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.service-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () { openServiceModal(btn); });
+  });
+  serviceModal.querySelectorAll('.modal-close, .modal-overlay').forEach(function (el) {
+    el.addEventListener('click', closeServiceModal);
+  });
+  document.getElementById('modal-send').addEventListener('click', function () {
+    if (!isValidPhone(modalPhone.value)) {
+      modalPhoneError.classList.remove('hidden');
+      modalPhone.focus();
+      return;
+    }
+    modalPhoneError.classList.add('hidden');
+    var text = encodeURIComponent(
+      'Здравствуйте! Хочу узнать точную цену на услугу: ' + modalService +
+      '. Ориентир: ' + modalPrice.textContent + '. Телефон: ' + modalPhone.value.trim()
+    );
+    window.open('https://wa.me/' + WHATSAPP_PHONE + '?text=' + text, '_blank', 'noopener');
+    closeServiceModal();
+    showToast('Заявка отправлена!', 'Менеджер перезвонит и назовёт точную цену.');
+  });
+
+  /* ---------- Лайтбокс галереи ---------- */
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightbox-img');
+  var lightboxCaption = document.getElementById('lightbox-caption');
+
+  function openLightbox(card) {
+    lightboxImg.src = card.getAttribute('data-img') || '';
+    lightboxImg.alt = card.getAttribute('data-caption') || '';
+    lightboxCaption.textContent = card.getAttribute('data-caption') || '';
+    lightbox.classList.remove('hidden');
+    lightbox.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    lightbox.classList.add('hidden');
+    lightbox.classList.remove('flex');
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.work-card').forEach(function (card) {
+    card.addEventListener('click', function () { openLightbox(card); });
+  });
+  lightbox.querySelectorAll('.lightbox-close, .lightbox-overlay').forEach(function (el) {
+    el.addEventListener('click', closeLightbox);
+  });
+
+  /* ---------- Закрытие по Escape ---------- */
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (!serviceModal.classList.contains('hidden')) closeServiceModal();
+    if (!lightbox.classList.contains('hidden')) closeLightbox();
+  });
+})();
+</script>
+</main>
+</body>
+</html>
