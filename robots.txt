@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /*.bak
+
+Sitemap: https://web-dev22.github.io/upgrade-detailing/sitemap.xml
